@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payload</title>
+  <link rel="stylesheet" href="css/popup.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Top Heading -->
+    <header class="header">
+      <div class="logo-wrap">
+        <div class="logo-dot"></div>
+        <h1 class="title">Payload</h1>
+      </div>
+      <span class="version-badge" id="versionBadge">v1.0.0</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content">
+      <div class="card fade-in">
+        <div class="card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <h2>Ready</h2>
+        <p class="subtitle">Professional payload tools for your team. Clean, fast, and always in sync.</p>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="btnCheckUpdate">
+          <span>Check for Updates</span>
+        </button>
+        <button class="btn secondary" id="btnOpenGuide">
+          <span>Quick Guide</span>
+        </button>
+      </div>
+
+      <div class="status-bar" id="statusBar">
+        <div class="status-dot"></div>
+        <span id="statusText">All systems ready</span>
+      </div>
+    </main>
+
+    <!-- Bottom Branding -->
+    <footer class="footer">
+      <span class="brand">Arman R Bhardwaj</span>
+    </footer>
+  </div>
+
+  <!-- One-time Update Modal -->
+  <div class="modal-overlay" id="updateModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>New Update Available</h3>
+        <button class="close-btn" id="closeModal" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="update-image" id="updateImage">
+          <div class="update-placeholder">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>What's New</span>
+          </div>
+        </div>
+        <div class="update-info">
+          <p class="update-title" id="updateTitle">Payload 1.0.0</p>
+          <ul class="update-list" id="updateList">
+            <li>Clean professional interface</li>
+            <li>One-time team update alerts</li>
+            <li>Comfort color system</li>
+            <li>Smooth micro-interactions</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn primary full" id="btnGotIt">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/popup.js"></script>
+</body>
+</html>
