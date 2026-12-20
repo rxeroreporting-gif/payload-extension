@@ -1,0 +1,15 @@
+{
+  "latestVersion": "1.0.0",
+  "announcement": {
+    "id": "2026-12-update-001",
+    "title": "Naya update aa gaya!",
+    "message": "Payload ab aur fast hai. Details neeche dekho.",
+    "points": [
+      "Yahan 2-4 chhote points likho",
+      "Image ka link neeche 'image' me daalo (https hi chalega)"
+    ],
+    "image": "https://raw.githubusercontent.com/YOUR-USERNAME/payload-extension/main/update-feed/update-banner.png",
+    "link": "",
+    "linkText": ""
+  }
+}

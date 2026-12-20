@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payload</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
+      <div class="brand">
+        <img class="logo" src="../assets/icon48.png" alt="">
+        <div class="titles">
+          <h1>Payload</h1>
+          <p>Atlas order payload toolkit</p>
+        </div>
+        <div class="status" id="status"><span class="dot"></span><span id="statusText">Checking</span></div>
+      </div>
+    </header>
+
+    <main>
+      <div class="banner warn hidden rise" id="updateBanner" style="--i:0"></div>
+
+      <section class="card rise hidden" id="notAtlas" style="--i:1">
+        <div class="empty">
+          <div class="empty-ico">&#128279;</div>
+          <h2>Atlas order page kholo</h2>
+          <p>Extension sirf <b>atlas.urbanpiper.com</b> par kaam karta hai.</p>
+          <button class="btn primary" id="btnOpenAtlas"><span>Open Atlas</span></button>
+        </div>
+      </section>
+
+      <section class="card rise hidden" id="needRefresh" style="--i:1">
+        <div class="empty">
+          <div class="empty-ico">&#8635;</div>
+          <h2>Page refresh karo</h2>
+          <p>Extension abhi install/update hua hai. Atlas page ko ek baar reload karo.</p>
+          <button class="btn primary" id="btnReload"><span>Reload page</span></button>
+        </div>
+      </section>
+
+      <div id="ready" class="hidden">
+        <section class="card rise" style="--i:1">
+          <div class="banner warn hidden" id="staleBanner"></div>
+          <div class="rows">
+            <div class="row"><span class="k">Order ID</span><span class="v" id="vOrder">&mdash;</span></div>
+            <div class="row"><span class="k">Payload size</span><span class="v" id="vSize">&mdash;</span></div>
+            <div class="row"><span class="k">Merchant ID -1</span><span class="v" id="vBad">&mdash;</span></div>
+          </div>
+          <div class="actions">
+            <button class="btn primary" id="btnFetch"><span class="spin"></span><span class="lbl">Fetch Payload</span></button>
+            <button class="btn soft" id="btnCopy" disabled><span class="lbl">Copy Payload</span></button>
+          </div>
+          <p class="hint" id="hint">Order detail page par Fetch dabao. Webhooks &rsaquo; Order placed khud khulega.</p>
+        </section>
+
+        <section class="card rise hidden" id="fixCard" style="--i:2">
+          <div class="card-head">
+            <h3>Merchant ID fix</h3>
+            <span class="pill" id="fixCount">0</span>
+          </div>
+          <p class="hint">Har item ki Correct ID likho, phir Replace &amp; Copy dabao.</p>
+          <div id="fixList" class="fix-list"></div>
+          <button class="btn amber" id="btnReplace"><span class="lbl">Replace &amp; Copy</span></button>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <span class="by">Arman R Bhardwaj</span>
+      <span class="ver" id="ver"></span>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <img id="mImg" class="m-img hidden" alt="">
+      <div class="m-body">
+        <span class="chip">NEW UPDATE</span>
+        <h2 id="mTitle"></h2>
+        <p id="mMsg"></p>
+        <ul id="mPoints"></ul>
+        <div class="m-row">
+          <a id="mLink" class="btn soft hidden" target="_blank" rel="noopener"></a>
+          <button id="mOk" class="btn primary"><span>Got it</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

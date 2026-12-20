@@ -1,0 +1,12 @@
+{
+  "id": "bundled-1.0.0",
+  "title": "Payload v1.0 is live",
+  "message": "Atlas order ka payload ab ek click me copy hoga.",
+  "points": [
+    "One-click Fetch Payload (Webhooks > Order placed khud khulega)",
+    "Compact JSON copy - Excel ke liye ready",
+    "Merchant ID -1 detect karke Correct ID se Replace & Copy",
+    "Naye updates team ke PC par apne aap aayenge"
+  ],
+  "image": "assets/whatsnew.png"
+}
